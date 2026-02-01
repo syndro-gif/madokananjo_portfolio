@@ -1,0 +1,104 @@
+@media screen and (min-width: 769px) {
+  .works {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .works-image {
+    width: 50%;
+  }
+
+  .works-text {
+    width: 50%;
+  }
+}
+
+
+@font-face {
+  font-family: "KoharuIroSunray";
+  src: url("font/GN-Koharuiro_Sunray.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+body {
+  margin: 0;
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.loading-wrapper {
+  position: relative;
+  width: 320px;
+  height: 320px;
+}
+
+/* SVG全体 */
+.ring {
+  transform: rotate(-90deg);
+  /* 90度スタート */
+}
+
+/* 背景円 */
+.ring-bg {
+  fill: none;
+  stroke: #023C37;
+  stroke-width: 2;
+}
+
+/* 進捗円 */
+.ring-progress {
+  fill: none;
+  stroke: #FFB7AF;
+  stroke-width: 8;
+  stroke-linecap: round;
+
+  stroke-dasharray: 879;
+  /* 円周 */
+  stroke-dashoffset: 879;
+  /* 最初は0% */
+  transition: stroke-dashoffset 0.05s linear;
+}
+
+/* dot */
+.ring-dot {
+  fill: #023C37;
+  transform-origin: 160px 160px;
+  transition: transform 0.05s linear;
+}
+
+/* テキスト */
+.loading-text {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #FFB7AF;
+  font-family: "KoharuIroSunray", sans-serif;
+  font-size: 30px;
+  margin-top: 6px;
+}
+
+.percent {
+  position: absolute;
+  top: 50%;
+  margin-left: 400px;
+  transform: translateY(-50%);
+  font-family: "KoharuIroSunray", sans-serif;
+  transform: translate(-50%, -50%);
+  color: #FFB7AF;
+  font-size: 18px;
+  transition: left 0.4s ease,
+    transform 0.4s ease;
+}
+
+.percent.is-complete {
+  left: calc(50% + 140px + 40px);
+  transform: translateY(-50%);
+}

@@ -1,0 +1,242 @@
+@media screen and (min-width: 769px) {
+    .works {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+
+    .works-image {
+        width: 50%;
+    }
+
+    .works-text {
+        width: 50%;
+    }
+}
+
+/*========フォント読み込み========*/
+@font-face {
+    font-family: "KoharuIroSunray";
+    src: url("../font/GN-Koharuiro_Sunray.ttf");
+}
+
+
+body {
+    margin: 0;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    color: #0f3d37;
+}
+
+/* ===== ヘッダー ===== */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 40px 13px;
+    font-family: "KoharuIroSunray", sans-serif;
+}
+
+.logo {
+    font-family: "KoharuIroSunray";
+    font-size: 45px;
+    margin-bottom: 4px;
+    /* 下の余白を詰める */
+}
+
+.subtitle {
+    font-size: 14px;
+    font-family: "Helvetica Neue";
+    color: #0f3d37;
+    margin-top: -10px;
+    /* 上の余白を消す */
+    margin-left: 2px;
+}
+
+
+.nav a {
+    margin-left: 24px;
+    text-decoration: none;
+    color: #0f3d37;
+    font-size: 30px;
+}
+
+.nav a.active {
+    color: #ffb3a7;
+}
+
+/*========ヘッダーとの仕切り線========*/
+.section-line {
+    border: none;
+    border-top: 1px solid #0f3d37;
+    margin-top: 0px;
+    /* ← ここだけ詰める */
+    margin-bottom: 24px;
+}
+
+.description {
+    font-size: 14px;
+    margin-left: 40px;
+    margin-bottom: 10px;
+}
+
+/* =================Worksエリア =========*/
+.works {
+    display: flex;
+    gap: 40px;
+    justify-content: flex-start;
+    max-width: 1200px;
+    margin: 100px auto 0;
+    padding-left: 300px;
+    padding-right: 120px;
+    padding-top: 100px;
+    ;
+}
+
+
+
+/* 画像コンテナは触らない */
+
+.no-shadow img {
+    box-shadow: none !important;
+    width: 800px;
+    flex-shrink: 0;
+    height: auto;
+    display: block;
+    margin-bottom: 0px;
+}
+
+/* 通常画像 */
+.works-image img {
+    width: 420px;
+    height: auto;
+    display: block;
+    box-shadow: 6px 8px 20px rgba(2, 60, 55, 0.6);
+    margin-bottom: 40px;
+}
+
+
+/* 横長画像だけ左にはみ出す */
+.works-image.wide img {
+    width: 600px;
+    margin-left: -180px;
+    /* ← ここだけ調整 */
+}
+
+/* テキスト */
+.works-text {
+    padding-left: 20px;
+    max-width: 420px;
+    /* ← 幅を固定 */
+    position: relative;
+    z-index: 1;
+}
+
+.works-text .title {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.works-text .date,
+.works-text .term {
+    font-size: 12px;
+    color: #0f3d37;
+    margin-bottom: 4px;
+}
+
+.works-text .detail {
+    margin-top: 10px;
+    line-height: 1.6;
+    font-size: 12px;
+}
+
+/* =================Worksエリア =========*/
+
+
+/* TOPへ戻るボタン */
+.to-top {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    width: 50px;
+    /* 横幅 */
+    height: 50px;
+    /* 高さを横幅と同じに */
+    border-radius: 50%;
+    /* 完全な円形 */
+    border: none;
+    background-color: #0f3d37;
+    color: #fff;
+    font-size: 14px;
+    cursor: pointer;
+    z-index: 999;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+
+    display: flex;
+    /* 文字を中央に配置 */
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* ホバー時に少し明るく */
+.to-top:hover {
+    background-color: #ffb3a7;
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.4);
+}
+
+/* クリックしたときの影と縮み */
+.to-top:active {
+    transform: translateY(2px);
+    /* 少し下に押し込む */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+    /* 影が濃くなる */
+}
+
+/* ボトムの波線 */
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #fff;
+}
+
+/* コンテンツ部分 */
+/* ページ全体のコンテンツ */
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #fff;
+    /* 下部に余白を追加 */
+    padding-bottom: 400px;
+    /* 波線と被らないようにする */
+}
+
+/* 波線を固定 */
+.custom-shape-divider-bottom {
+    position: fixed;
+    /* 画面下に固定 */
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 120px;
+    /* 波線の高さ */
+    pointer-events: none;
+    overflow: hidden;
+    line-height: 0;
+    z-index: 10;
+    /* 必要に応じて前面に */
+}
+
+/* SVG波線の色 */
+.shape-fill {
+    fill: #ffb7af;
+}
+
+/* SVGの表示調整 */
+.custom-shape-divider-bottom svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    transform: rotate(180deg);
+    /* 上向きにする場合 */
+}

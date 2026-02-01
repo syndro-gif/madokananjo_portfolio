@@ -1,0 +1,427 @@
+@media screen and (min-width: 769px) {
+  .works {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .works-image {
+    width: 50%;
+  }
+
+  .works-text {
+    width: 50%;
+  }
+}
+
+
+@font-face {
+  font-family: "KoharuIroSunray";
+  src: url("../font/GN-Koharuiro_Sunray.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  margin: 0;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  color: #0f3d37;
+}
+
+/* ===== ヘッダー ===== */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 40px;
+  border-bottom: 1px solid #0f3d37;
+  font-family: "KoharuIroSunray", sans-serif;
+}
+
+.logo {
+  font-size: 40px;
+  letter-spacing: 0.05em;
+  font-family: "KoharuIroSunray", sans-serif;
+}
+
+.nav a {
+  margin-left: 24px;
+  text-decoration: none;
+  color: #0f3d37;
+  font-size: 30px;
+}
+
+.nav a.active {
+  color: #ffb3a7;
+}
+
+
+/* ===== 指カーソル ===== */
+.hand-cursor {
+  position: absolute;
+  right: 40px;
+  bottom: 40px;
+  width: 80px;
+  pointer-events: none;
+}
+
+/* ===== スライダーエリア =====================＝＝＝＝＝＝＝＝＝= */
+body {
+  margin: 0;
+  background: #fff;
+}
+
+.slider-area {
+  position: relative;
+}
+
+
+/* スライダー枠 */
+.slider-container {
+  position: relative;
+  width: 100%;
+  max-width: 1000px;
+  height: 700px;
+  margin: 100px auto 0;
+  /* ← 上だけ離す */
+}
+
+
+
+/* スライダー本体 */
+.slider {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 30px;
+}
+
+.slides {
+  display: flex;
+  height: 100%;
+  transition: transform 0.4s ease;
+}
+
+.slide {
+  width: 100%;
+  height: 100%;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.slide img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+
+
+/* 矢印 */
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  z-index: 5;
+}
+
+.arrow img {
+  width: 100px;
+  height: auto;
+  display: block;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+/* 押したとき */
+.arrow:active img {
+  transform: scale(0.95);
+  filter: drop-shadow(0 3px 8px #ffb7af);
+}
+
+.arrow.left {
+  left: calc((100% - 1000px) / 2 - 150px);
+}
+
+.arrow.right {
+  right: calc((100% - 1000px) / 2 - 150px);
+}
+
+
+/* ピンク波 */
+
+.wave {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 350px;
+
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+  overflow: hidden;
+  /* ← これが超重要 */
+
+  z-index: 2;
+}
+
+.wave svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  /* ← 余計な隙間防止 */
+}
+
+
+/* ピンク波に重ねる文字 */
+.project-text {
+  position: absolute;
+  bottom: 24px;
+  left: 40px;
+  z-index: 2;
+  color: #0f3d37;
+  max-width: 60%;
+}
+
+
+.project-text h3 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.project-text .date {
+  font-size: 14px;
+  margin-bottom: 6px;
+  opacity: 0.8;
+}
+
+.project-text .description {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+
+
+/* ===== profile自己紹介 ====================== */
+.section-header {
+  max-width: 1100px;
+  /* ← ここで少し右へ */
+  margin: 200px auto 60px auto;
+  /* ← 上を200pxに */
+  padding-left: 40px;
+  text-align: left;
+}
+
+.section-title {
+  font-size: 50px;
+  letter-spacing: 0.1em;
+  margin: 0;
+  font-family: "KoharuIroSunray", sans-serif;
+}
+
+.section-subtitle {
+  font-size: 14px;
+  margin-top: 8px;
+  color: #0f3d37;
+}
+
+
+/* ===== 下の情報 ===== */
+.project-info {
+  width: 800px;
+  margin: 40px auto;
+  background: #ffb3a7;
+  border-radius: 0 0 20px 20px;
+  padding: 24px;
+}
+
+.project-info h2 {
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* 共通ラッパー */
+
+
+
+.profile-box,
+.contact-wrapper {
+  display: flex;
+  align-items: flex-start;
+  /* 縦線とアイコンを中央揃え */
+  gap: 40px;
+  /* アイコンとコンテンツの間隔 */
+  max-width: 1100px;
+  margin: 0 auto;
+  margin-bottom: 100px;
+}
+
+/* 左アイコン */
+.profile-icon img,
+.contact-icon img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* 縦線 */
+.profile-line {
+  width: 1px;
+  height: 450px;
+  /* アイコンの高さに合わせる */
+  background-color: #0f3d37;
+  align-self: center;
+  /* アイコン中央に揃える */
+  margin: 0;
+}
+
+.contact-line {
+  width: 1px;
+  height: 180px;
+  /* アイコンの高さに合わせる */
+  background-color: #0f3d37;
+  align-self: center;
+  /* アイコン中央に揃える */
+  margin: 0;
+}
+
+/* 右コンテンツ */
+.profile-content,
+.contact-content {
+  flex: 1;
+}
+
+/* テキスト系 */
+.profile-name {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.profile-name span {
+  font-size: 14px;
+}
+
+.profile-text,
+.contact-text {
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 24px;
+}
+
+.skill-title,
+.contact-name {
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+
+/* コードボックス */
+.skill-code {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.code-box {
+  width: 90px;
+  height: 110px;
+  border: 1px solid #0f3d37;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* Adobeアイコン */
+.skill-icons {
+  display: flex;
+  gap: 20px;
+}
+
+.icon-box {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.icon-box img {
+  width: 80%;
+  height: 80%;
+  object-fit: contain;
+}
+
+/* CONTACTボタン */
+/* CONTACTボタン */
+.contact-btn {
+  display: inline-block;
+  padding: 12px 32px;
+  border-radius: 30px;
+  background-color: #ffb3a7;
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* ホバー時 */
+.contact-btn:hover {
+  background-color: #0f3d37;
+  color: #fff;
+  /* 文字色はそのままでOK */
+}
+
+
+
+/* TOPへ戻るボタン */
+.to-top {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  width: 50px;
+  /* 横幅 */
+  height: 50px;
+  /* 高さを横幅と同じに */
+  border-radius: 50%;
+  /* 完全な円形 */
+  border: none;
+  background-color: #0f3d37;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  z-index: 999;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+
+  display: flex;
+  /* 文字を中央に配置 */
+  justify-content: center;
+  align-items: center;
+}
+
+
+/* ホバー時に少し明るく */
+.to-top:hover {
+  background-color: #ffb3a7;
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.4);
+}
+
+/* クリックしたときの影と縮み */
+.to-top:active {
+  transform: translateY(2px);
+  /* 少し下に押し込む */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+  /* 影が濃くなる */
+}

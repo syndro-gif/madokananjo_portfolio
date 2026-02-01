@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+	<meta charset="UTF-8">
+	<title>MADOKA NANJO</title>
+	<link rel="stylesheet" href="project.css">
+</head>
+
+<body>
+
+	<header class="header">
+		<div class="header-left">
+			<h1 class="logo">Project</h1>
+			<p class="subtitle">企画</p>
+		</div>
+
+		<nav class="nav">
+			<a href="../home/home.html">Home</a>
+			<a href="../works/works.html">Works</a>
+			<a href="../project/project.html" class="active">Project</a>
+			<a href="../illust/illust.html">Illustration</a>
+			<a href="../home/home.html#profile">Profile</a>
+		</nav>
+	</header>
+	<!----------works説明文---------->
+	<hr class="section-line"> <!----------hedderとの仕切り線---------->
+
+	<p class="description">
+		卒業制作として、また個人的な取り組みとして、<br>
+		都市空間の中で偶然出会った人々との交流を生み出すことを目的に、<br>
+		日常の中にある一瞬の接点に着目し、企画から実行まで行います。
+	</p>
+	<!-- 1project コンテンツ -->
+	<main class="works">
+		<!-- 上段 -->
+		<div class="works-top">
+			<div class="works-text">
+				<p class="title">卒業制作 -公共空間に屋台を置く-</p>
+				<p class="date">2024/2/-- 2025/3</p>
+			</div>
+		</div>
+
+		<!-- 下段 -->
+		<div class="works-images">
+			<div class="works-bottom">
+				<img src="../image/image_project/project2.webp" alt="制作物サンプル" width="900" height="630">
+				<img src="../image/image_project/project3.webp" alt="制作物サンプル" width="900" height="630">
+				<img src="../image/image_project/project4.webp" alt="制作物サンプル" width="900" height="630">
+			</div>
+		</div>
+	</main>
+	<!-- 2project コンテンツ -->
+	<main class="works">
+		<div class="works-text">
+			<p class="title">ジャリバタ文庫</p>
+			<p class="date">2025/8/--</p>
+
+			<p class="detail">
+			<p class="detail">
+				抽象絵本と屋台という仕組みを通して、感情の共有や人と人との交流を生み出す企画を、<br>
+				2人グループで行っています。<br><br>
+				今後は、古民家や古本屋、フリーマーケット、あるいは道端などに屋台がふと出現する形で展開し、<br>
+				普段あまり交流することのない人々から、抽象絵本に対する率直な意見や感想を集めていく予定です。<br>
+				<br>
+				それと同時に、抽象絵本の構成や素材、表現方法についても試行錯誤を重ね、<br>
+				人の感情や反応を手がかりにしながら、より良い形を探る実験的な取り組みを行っていきます。
+			</p>
+
+			</p>
+		</div>
+		<div class="works-bottom">
+			<img src="../image/image_project/icon_jaribata.webp" alt="制作物サンプル" width="450" height="400">
+			<img src="../image/image_project/jaribata.webp" alt="制作物サンプル" width="800" height="700">
+		</div>
+	</main>
+	<!-- 波線用の余白 -->
+	<div class="custom-shape-divider-bottom">
+		<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+			<path
+				d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z"
+				class="shape-fill"></path>
+		</svg>
+	</div>
+	<!-- Topボタン（見た目だけ） -->
+	<button id="toTop" class="to-top">↑ TOP</button>
+	</div>
+	<script>
+		const toTopBtn = document.getElementById("toTop");
+
+		toTopBtn.addEventListener("click", () => {
+			window.scrollTo({
+				top: 0,
+				behavior: "smooth"
+			});
+		});
+	</script>
+
+</body>
+
+</html>

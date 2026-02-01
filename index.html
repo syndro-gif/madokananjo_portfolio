@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+	<meta charset="UTF-8">
+	<title>Loading</title>
+	<link rel="stylesheet" href="loading.css">
+</head>
+
+<body>
+
+	<!-- ローディング画面 -->
+	<div class="loading-wrapper">
+		<svg class="ring" width="320" height="320" viewBox="0 0 320 320">
+			<circle class="ring-bg" cx="160" cy="160" r="140" />
+			<circle class="ring-progress" cx="160" cy="160" r="140" />
+			<circle class="ring-dot" r="6" cx="160" cy="20" />
+		</svg>
+
+		<div class="loading-text">
+			<p>Now Loading</p>
+			<span id="percent">0%</span>
+		</div>
+	</div>
+
+	<!-- JSはここだけ -->
+	<script src="loading.js"></script>
+</body>
+
+</html>
